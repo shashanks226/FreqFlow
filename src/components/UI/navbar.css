@@ -1,0 +1,59 @@
+.navbar {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 90%;
+  max-width: 900px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 20px;
+  z-index: 20;
+
+  backdrop-filter: blur(20px);
+  background: rgb(72, 112, 107);
+
+  border-radius: 20px;
+}
+
+/* Logo */
+.logo {
+  font-size: 1.5rem;
+}
+
+/* Mode Display */
+.mode-display {
+  font-size: 0.9rem;
+  color: #ebd50d;
+}
+
+.mode-display span {
+  color: #00E5FF;
+  font-weight: bold;
+}
+
+/* Buttons */
+.nav-right {
+  display: flex;
+  gap: 10px;
+}
+
+.nav-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid #00E5FF;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #00E5FF;
+  color: rgb(83, 36, 36);
+  box-shadow: 0 0 10px #00E5FF;
+}

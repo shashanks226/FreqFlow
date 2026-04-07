@@ -1,0 +1,51 @@
+.loader-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #0A0A0A;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  z-index: 999;
+}
+
+/* Title */
+.loader-title {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #00E5FF;
+
+  text-shadow: 0 0 10px #00E5FF,
+               0 0 20px #00E5FF,
+               0 0 40px #00E5FF;
+}
+
+/* Ring Animation */
+.loader-ring {
+  width: 80px;
+  height: 80px;
+  border: 4px solid transparent;
+  border-top: 4px solid #00E5FF;
+  border-radius: 50%;
+
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+/* Text */
+.loader-text {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* Animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

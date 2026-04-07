@@ -1,0 +1,32 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+
+  background: radial-gradient(circle at top, #0a0a0a, #000000);
+  color: white;
+}
+
+/* App Layout */
+.app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+/* Glass Panel */
+.glass {
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+}

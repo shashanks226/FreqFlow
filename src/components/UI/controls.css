@@ -1,0 +1,31 @@
+.controls-panel h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+.controls-panel {
+  position: absolute;
+  top: 80px;
+  left: 30px;
+
+  width: 280px;
+  padding: 20px;
+
+  z-index: 10;
+
+  backdrop-filter: blur(20px);
+  background: rgba(255, 8, 8, 0.05);
+
+  border: 1px solid rgba(255, 13, 13, 0.1);
+  border-radius: 20px;
+
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+  
+}
+
+h2 {
+  color:rgb(246, 255, 0);
+}
+
+h4{
+  color: rgb(236, 245, 0);
+}
